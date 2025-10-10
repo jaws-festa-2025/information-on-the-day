@@ -15,18 +15,20 @@ SNSではぜひ `#jawsfesta2025` のハッシュタグを付けてシェアを�
 
 ## Wi-Fi は 14:30 から！
 
-各部屋に貼ってありますが自粛をお願いします！
-会場Wi-Fi、あまり強くないので、会場内配信が終わってからご利用ください。
+会場内 Wi-Fi は 14:30 以降に利用可能 です。
 
-接続情報は14時ごろ、このページでもご案内します。
+各部屋に接続情報を掲示してありますが、会場内配信が終了するまではご利用をお控えください。
+イベント進行や配信への影響防止のためのご協力をお願いします。
+
+接続情報は 14時頃、このページにも掲載予定 です。
 
 ## 近江町交流プラザ4Fは食事禁止
 
-- **<img src="{{ site.baseurl }}/assets/images/enji-kani_512.png" style="height: 1em; width: auto; vertical-align: baseline;">
+- 🚫 **<img src="{{ site.baseurl }}/assets/images/enji-kani_512.png" style="height: 1em; width: auto; vertical-align: baseline;">
 近江町交流プラザ
 <img src="{{ site.baseurl }}/assets/images/enji-kani_512.png" style="height: 1em; width: auto; vertical-align: baseline;">
 は会場食事禁止**
-- <img src="{{ site.baseurl }}/assets/images/kusa-building_512.png" style="height: 1em; width: auto; vertical-align: baseline;">
+- ✅ <img src="{{ site.baseurl }}/assets/images/kusa-building_512.png" style="height: 1em; width: auto; vertical-align: baseline;">
 ITビジネスプラザ武蔵
 <img src="{{ site.baseurl }}/assets/images/kusa-building_512.png" style="height: 1em; width: auto; vertical-align: baseline;">
 はOK(マルチメディアスタジオ以外)
@@ -36,7 +38,7 @@ ITビジネスプラザ武蔵
 - 飲み残し厳禁！！
 - 食べ残し厳禁！！
 - ゴミは重ねるとかつぶすとかして圧縮にご協力ください
-- ペットボトルはキャップ・包み紙を燃えるゴミへ
+- ペットボトルはキャップ・ラベルを外して分別してください、外したものは燃えるゴミです
 
 ## [📝 参加者アンケート](https://forms.gle/vwhUP5oFdMyPrzzq9)
 
@@ -70,8 +72,11 @@ ITビジネスプラザ武蔵
 
 # 傘立ての使い方
 
-傘はなるべく傘袋に入れて会場をぬらさないようにお願いします。傘袋は受付などに置いてあります。
-傘立てはある部屋・ない部屋あります。忘れないようにお願いします！
+傘はできるだけ傘袋に入れて、会場を濡らさないようにご協力ください。
+
+傘袋は受付などに設置しています。
+
+傘立てがある部屋とない部屋があります。 お帰りの際は、傘の忘れ物にご注意ください。
 
 # 部屋の案内
 
@@ -91,7 +96,7 @@ ITビジネスプラザ武蔵
 
 # 喫煙所 🚬
 
-ITビジネスプラザ武蔵4Fのテラスにあります。(外です)
+喫煙所は ITビジネスプラザ武蔵4F テラス（屋外） に設置しています。
 
 # 休憩所
 
@@ -103,7 +108,8 @@ ITビジネスプラザ武蔵5Fクローク横に充電室を用意していま�
 
 # セルフクロークの使い方
 
-武蔵 5Fにクロークを用意してます。部外者は入らないように見張っていますが、貴重品などは預けないでください！
+武蔵5Fにクロークを設置しています。
+スタッフが見回りを行っていますが、貴重品は預けないでください。
 
 ## 預け方
 
@@ -116,7 +122,7 @@ ITビジネスプラザ武蔵5Fクローク横に充電室を用意していま�
 
 ## 取り出し方
 
-1. 自分の荷物を取り出します
+1. 自分の荷物を探します
 2. 自分の荷札の下半分を取り出します
 2. スタッフに声がけして、荷札の上下がマッチしてることをみせます
 3. 荷札を外して、ゴミ箱へ
