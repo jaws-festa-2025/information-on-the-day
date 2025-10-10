@@ -58,6 +58,7 @@ body {
   background-color: var(--color-beige) !important;
   color: var(--color-black) !important;
   line-height: 1.7 !important;
+  font-size: 24px !important;  /* デフォルトの16pxから18pxに */
 }
 
 /* ========================================
@@ -74,20 +75,24 @@ h1 {
   border-bottom: 3px solid var(--color-crimson) !important;
   padding-bottom: var(--spacing-sm) !important;
   font-weight: 700 !important;
+  font-size: 2.75rem !important;  /* 少し大きく */
 }
 
 h2 {
   color: var(--color-green) !important;
   border-left: 4px solid var(--color-green) !important;
   padding-left: var(--spacing-sm) !important;
+  font-size: 2.25rem !important;  /* 少し大きく */
 }
 
 h3 {
   color: var(--color-crimson) !important;
+  font-size: 1.75rem !important;  /* 少し大きく */
 }
 
 h4 {
   color: var(--color-green) !important;
+  font-size: 1.5rem !important;  /* 少し大きく */
 }
 
 a {
@@ -225,9 +230,6 @@ a:hover {
    ======================================== */
 
 .post-header {
-  margin-bottom: var(--spacing-xl) !important;
-  padding-bottom: var(--spacing-lg) !important;
-  border-bottom: 2px solid var(--color-beige) !important;
 }
 
 .post-title {
@@ -250,6 +252,13 @@ code {
   background-color: var(--color-gray-100) !important;
   color: var(--color-crimson) !important;
   border-radius: var(--border-radius-sm) !important;
+  font-size: 1em !important;  /* 本文と同じサイズに */
+  padding: 0.2em 0.4em !important;  /* 少し余白を追加 */
+}
+
+/* インラインコード（language-plaintext highlighter-rouge） */
+.language-plaintext.highlighter-rouge {
+  font-size: 1em !important;  /* 本文と同じサイズ */
 }
 
 pre {
@@ -267,6 +276,7 @@ pre {
   background-color: var(--color-gray-600) !important;
   border-left: 4px solid var(--color-crimson) !important;
   border-radius: var(--border-radius) !important;
+  font-size: 1em !important;  /* ハイライトも大きく */
 }
 
 /* ========================================
